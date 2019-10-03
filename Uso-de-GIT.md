@@ -1,5 +1,5 @@
  # Conociendo uso de Git 
-
+![Ciudad del eterno sol ](https://raw.githubusercontent.com/alexander5167/programacion-1920/master/catamayo.jpg)
  **Listado de comandos especiales:**
 
  * git clone:_Dirreccion de repositorio_
