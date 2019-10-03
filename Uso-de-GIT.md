@@ -1,6 +1,6 @@
  # Conociendo uso de Git 
 
- Listado de comandos especiales:
+ **Listado de comandos especiales:**
 
  * git clone:_Dirreccion de repositorio_
  * git add .:_Agregar comandos_
