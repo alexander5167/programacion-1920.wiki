@@ -1,0 +1,2 @@
+instalar java 
+instalas ´python
